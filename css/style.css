@@ -295,7 +295,7 @@ h2 { font-size: 2rem; margin-bottom: 2.5rem; }
     position: relative; max-width: 340px; width: 100%; margin: 0 auto;
 }
 .sobre-foto img {
-    width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%;
+    width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center top;
     border-radius: var(--radius-lg); border: 1px solid var(--border);
 }
 /* Moldura deslocada que ecoa a cor de destaque da paleta */
