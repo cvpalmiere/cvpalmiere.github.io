@@ -10,6 +10,20 @@
     <meta property="og:description" content="Portfólio de Carla Palmiere: analista de dados em formação em Brasília." />
     <meta property="og:type" content="website" />
 
+    <meta name="theme-color" content="#252B2B" />
+    <!-- Aplica o tema salvo (ou o do sistema) antes da página pintar, evitando flash de cor -->
+    <script>
+        (function () {
+            var tema = 'dark';
+            try {
+                var salvo = localStorage.getItem('tema');
+                if (salvo === 'light' || salvo === 'dark') tema = salvo;
+                else if (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) tema = 'light';
+            } catch (e) {}
+            document.documentElement.setAttribute('data-tema', tema);
+        })();
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
@@ -60,6 +74,10 @@
             <span class="section-label reveal">Sobre mim</span>
             <h2 class="reveal">Quem sou eu</h2>
             <div class="sobre-grid">
+                <figure class="sobre-foto reveal">
+                    <img src="assets/foto/carla.jpg" alt="Foto de Carla Palmiere sorrindo" width="900" height="1302" loading="lazy" />
+                </figure>
+                <div class="sobre-conteudo">
                 <div class="sobre-texto reveal">
                     <p>
                         Sou analista de dados em formação, em Brasília, com
@@ -92,6 +110,7 @@
                         <span>C</span>
                         <span>Claude</span>
                     </div>
+                </div>
                 </div>
             </div>
         </section>
@@ -150,6 +169,7 @@
     <script src="js/TextSphere.js"></script>
     <script src="js/Ui.js"></script>
     <script src="js/Navbar.js"></script>
+    <script src="js/Theme.js"></script>
     <script src="js/Experiences.js"></script>
     <script src="js/Projects.js"></script>
     <script src="js/Certificates.js"></script>

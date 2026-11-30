@@ -6,6 +6,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     initSphere();
     initNavbar();
+    initTheme();
     initExperiences();
     initProjects();
     initCertificates();
@@ -25,7 +26,8 @@ function initSphere() {
 
     const sphere = TextSphere({
         word: 'Carla Palmiere',
-        color: '#D4A574',
+        // Lê a cor da esfera do tema ativo a cada quadro, para acompanhar o modo claro/escuro.
+        color: () => getComputedStyle(document.documentElement).getPropertyValue('--sphere').trim() || '#D9656C',
         font: {
             fontFamily: "'Space Grotesk', sans-serif",
             fontWeight: 500,
@@ -38,6 +40,7 @@ function initSphere() {
     });
 
     sphere.render(container);
+    window.esferaFundo = sphere;
 }
 
 // ============================================================

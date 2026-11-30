@@ -45,32 +45,62 @@ function initCertificates() {
             ],
         },
 
-        // ============ Database Foundations — Oracle ============
+        // ============ Database Foundations — Oracle Academy ============
         {
             category: 'db',
-            title: 'Database Foundations',
-            issuer: 'Oracle',
-            meta: 'Em andamento · Modelagem · SQL · Oracle APEX',
-            focus: ['SQL', 'Oracle DB', 'Modelagem', 'APEX'],
+            title: 'Database Foundations (Português)',
+            issuer: 'Oracle Academy / CEUB',
+            meta: 'Concluído em 23/11/2026 · Carga recomendada: 90 horas · 12 semanas',
+            focus: ['SQL', 'Modelagem', 'ERD', 'Oracle SQL Developer Data Modeler'],
             tone: 'sky',
-            image: null,
-            summary: 'Curso oficial da Oracle com foco em design de banco de dados, modelagem relacional e introdução ao SQL. Currículo orientado a projeto com certificação reconhecida pelo setor.',
+            image: 'assets/certificados/oracle_database_foundations.png',
+            summary: 'Award of Completion da Oracle Academy pela conclusão de todo o curso. Apresenta os conceitos do banco de dados relacional, da terminologia à modelagem de dados, criação e mapeamento de Diagramas Entidade-Relacionamento (ERDs) e uso de SQL para interagir com o banco.',
             bullets: [
                 {
                     title: 'Modelagem de Dados',
-                    text: 'Técnicas de design de banco de dados, diagrama entidade-relacionamento (ERD) e refinamento do modelo de dados.',
+                    text: 'Bancos de dados e modelagem, criação de ERDs e refinamento do modelo de dados (seções 2 e 3).',
                 },
                 {
                     title: 'Oracle SQL Developer Data Modeler',
-                    text: 'Ferramenta profissional para criar e mapear modelos físicos a partir de modelos lógicos.',
+                    text: 'Ferramenta usada para criar os ERDs e mapear o modelo lógico para o modelo físico (seções 4 e 5).',
                 },
                 {
                     title: 'Introdução ao SQL',
-                    text: 'Criação, execução e salvamento de instruções SQL no Oracle Application Express (APEX).',
+                    text: 'Uso da Structured Query Language para interagir com um banco de dados relacional (seção 6).',
                 },
                 {
-                    title: 'Certificação Oracle',
-                    text: 'Curso preparatório com reconhecimento do setor e exames intermediário, final e cumulativo ao longo de 6 seções.',
+                    title: 'Avaliações',
+                    text: 'Exame intermediário (S1-S3), exame final (S4-S6) e exame final cumulativo (S1-S6).',
+                },
+            ],
+        },
+
+        // ============ Solve It with SQL — Oracle Academy ============
+        {
+            category: 'db',
+            title: 'Solve It with SQL (Português)',
+            issuer: 'Oracle Academy / CEUB',
+            meta: 'Concluído em 23/11/2026 · Carga recomendada: 25 horas · 5 semanas',
+            focus: ['SQL', 'Junções (JOIN)', 'Oracle APEX', 'Design de Banco de Dados'],
+            tone: 'sky',
+            image: 'assets/certificados/oracle_solve_it_with_sql.png',
+            summary: 'Certificate of Attendance da Oracle Academy. Curso prático que prepara o Oracle Application Express (APEX), introduz o SQL e trabalha a manipulação de banco de dados até a construção de um aplicativo APEX.',
+            bullets: [
+                {
+                    title: 'Oracle APEX',
+                    text: 'Preparação do ambiente do Oracle Application Express, ferramenta de desenvolvimento, implantação e manutenção de aplicativos web.',
+                },
+                {
+                    title: 'Introdução ao SQL e junções',
+                    text: 'Consultas SQL e junções para combinar dados de várias tabelas.',
+                },
+                {
+                    title: 'Design do Banco de Dados',
+                    text: 'Estruturação de tabelas e relacionamentos antes de montar a solução.',
+                },
+                {
+                    title: 'Aplicativo APEX',
+                    text: 'Lição final: resolver um problema real construindo um aplicativo no APEX.',
                 },
             ],
         },

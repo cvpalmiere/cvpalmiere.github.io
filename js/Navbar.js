@@ -24,11 +24,13 @@ function initNavbar() {
                     <a href="#contato">Contato</a>
                 </div>
 
-                <a href="mailto:carlavick07@gmail.com" class="navbar-cta">Fale comigo</a>
-
-                <button class="navbar-hamburguer" id="hamburguer" aria-label="Abrir menu" aria-expanded="false">
-                    <span id="hamburguer-icon">${ICONES.menu}</span>
-                </button>
+                <div class="navbar-acoes">
+                    <button class="tema-toggle" id="tema-toggle" type="button" aria-label="Alternar tema claro/escuro"></button>
+                    <a href="mailto:carlavick07@gmail.com" class="navbar-cta">Fale comigo</a>
+                    <button class="navbar-hamburguer" id="hamburguer" aria-label="Abrir menu" aria-expanded="false">
+                        <span id="hamburguer-icon">${ICONES.menu}</span>
+                    </button>
+                </div>
             </div>
 
             <div class="navbar-mobile" id="navbar-mobile">

@@ -194,7 +194,7 @@ function TextSphere({
         const verticalOffset = (canvasHeight - VIEWBOX_SIZE * logicalScale) / 2;
 
         ctx.clearRect(0, 0, canvasWidth, canvasHeight);
-        ctx.fillStyle = color;
+        ctx.fillStyle = typeof color === 'function' ? color() : color;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
 
@@ -299,6 +299,7 @@ function TextSphere({
     };
 
     return {
+        refresh: scheduleFrame,
         render,
         destroy,
         canvas,
